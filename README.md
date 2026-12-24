@@ -55,8 +55,6 @@ git clone https://github.com/bgokalp10/hub-ubis.git
 cp -r hub-ubis/hub-ubis ~/.claude/skills/
 ```
 
-Depo özeldir. Erişim için depo sahibinden davet isteyin.
-
 ## Kullanım
 
 1. Tarayıcınızdan HUB'a ve UBİS'e giriş yapın. Sekmeleri açık bırakın.
